@@ -193,3 +193,8 @@ Distributed under the MIT License. See `LICENSE` for more information.
 <p align="center">
   Show your support by giving this project a ⭐ on GitHub!
 </p>
+
+---
+
+> Maintained by [Salih Tutun, PhD](https://github.com/salihtutun) · [Cobsmind](https://cobsmind.com/en/) · [WashU Olin](https://olin.wustl.edu)
+
